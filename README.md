@@ -82,4 +82,4 @@
 
 * **Google Prompting Essentials (Specialization - 4 Courses)** — *Google / Coursera (Sep 18, 2025)*
   * **รายละเอียด:** ผ่านการอบรมทักษะการออกแบบ Prompt เพื่อใช้งาน AI ในการทำงาน (Start Writing Prompts like a Pro, Design Prompts for Everyday Work Tasks, Speed Up Data Analysis and Presentation Building และ Use AI as a Creative or Expert Partner)
-  * **หลักฐาน:** [📄 คลิกเพื่อเปิดดูรูปเกียรติบัตร](good.png)
+  * **หลักฐาน:** [📄 คลิกเพื่อเปิดดูรูปเกียรติบัตร](good.jpg)
