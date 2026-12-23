@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👨‍💻 [ใส่ชื่อ-นามสกุลใหม่ของคุณที่นี่]
+# 👨‍💻 Thapanawat Khayankarn
 ### **IT Professional | System Administrator | IT Support Specialist**
 
 📍 **ต.ปากน้ำ อ.เมือง จ.กระบี่, ประเทศไทย**  
@@ -80,10 +80,6 @@
 
 ## 🏆 Certificates & Training (เกียรติบัตรและการอบรม)
 
-* **[ชื่อหลักสูตรอบรม / เกียรติบัตรที่ 1]** — *[หน่วยงานที่ออกให้] ([ปีที่ได้รับ])*
-  * **รายละเอียด:** [อธิบายสั้นๆ เกี่ยวกับเนื้อหาหรือทักษะที่ได้จากการอบรม]
-  * **หลักฐาน:** [📄 คลิกเพื่อเปิดดูรูปเกียรติบัตร](certificates/cert1.jpg)
-
-* **[ชื่อหลักสูตรอบรม / เกียรติบัตรที่ 2]** — *[หน่วยงานที่ออกให้] ([ปีที่ได้รับ])*
-  * **รายละเอียด:** [อธิบายสั้นๆ เกี่ยวกับเนื้อหาหรือทักษะที่ได้จากการอบรม]
-  * **หลักฐาน:** [📄 คลิกเพื่อเปิดดูรูปเกียรติบัตร](certificates/cert2.jpg)
+* **Google Prompting Essentials (Specialization - 4 Courses)** — *Google / Coursera (Sep 18, 2025)*
+  * **รายละเอียด:** ผ่านการอบรมทักษะการออกแบบ Prompt เพื่อใช้งาน AI ในการทำงาน (Start Writing Prompts like a Pro, Design Prompts for Everyday Work Tasks, Speed Up Data Analysis and Presentation Building และ Use AI as a Creative or Expert Partner)
+  * **หลักฐาน:** [📄 คลิกเพื่อเปิดดูรูปเกียรติบัตร](good.png) | [🔗 ตรวจสอบใบรับรองออนไลน์ (Coursera)](https://coursera.org)
